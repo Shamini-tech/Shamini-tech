@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:4B0082&height=200&section=header&text=SHAMINI%20SENTHILKUMAR&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=ASPIRING%20SOFTWARE%20ENGINEER%20|%20AI%20%26%20DATA%20SCIENCE&descAlignY=62&descAlign=50" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:4B0082&height=200&section=header&text=SHAMINI%20SENTHILKUMAR&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=ASPIRING%20DATA%20SCIENTIST%20%26%20FULL%20STACK%20DEVELOPER&descAlignY=62&descAlign=50" width="100%" />
 </p>
 
 <p align="center">
@@ -50,26 +50,30 @@ B.Tech student in **Artificial Intelligence & Data Science** at *Kumaraguru Coll
 
 | Project | Description | Tech Stack | Repository |
 | :--- | :--- | :--- | :---: |
+| **Smart Campus Energy Digital Twin** | Digital twin of a five-building campus with day-ahead forecasting, anomaly detection and what-if energy and CO2 scenarios, using replayed historical data and simulated sensors. | Python, FastAPI, MQTT, TimescaleDB, LightGBM, React | [View Repo](https://github.com/Shamini-tech/smart-campus-digital-twin) |
+| **DroneOps (Project Drone)** | Semi-autonomous drone management software for harbour operations with live tracking and AI obstacle detection. | React.js, Context API | [View Repo](https://github.com/Shamini-tech/Project_drone) |
+| **Crop & Disease Detection** | AI mobile app combining crop recommendation with deep learning plant disease identification. Worked on the backend. | Python, ML, Computer Vision | [View Repo](https://github.com/Shamini-tech/crop-recomendation-and-disease-detection) |
 | **GIE Rubric Dashboard** | Full-stack rubric assessment analytics dashboard that ingests multi-cohort data and serves dynamic skill performance visualizations. | FastAPI, Pandas, JS, Chart.js | [View Repo](https://github.com/Shamini-tech/gie-dashboard) |
-| **Project Drone** | Semi-autonomous drone management software for harbour operations with live tracking and AI obstacle detection. | React.js, Context API | [View Repo](https://github.com/Shamini-tech/Project_drone) |
-| **Tongues Translation** | Real-time translation web app with voice dictation, speech synthesis, and two-tier API failover. | React, Node.js, Web Speech API | [View Repo](https://github.com/Shamini-tech/tonges-fullstack) |
-| **Crop & Disease Detection** | AI mobile app combining crop recommendation with deep learning plant disease identification. | Python, ML, Computer Vision | [View Repo](https://github.com/Shamini-tech/crop-recomendation-and-disease-detection) |
 | **Student Database System** | Full-stack CRUD application for tracking student records and calculating academic results. | Node.js, Express, MongoDB | [View Repo](https://github.com/Shamini-tech/Student-Database-Management-System) |
+| **Tongues Translation** | Real-time translation web app with voice dictation, speech synthesis, and multi-provider API failover. | React, Node.js, Express, MongoDB, Web Speech API | [View Repo](https://github.com/Shamini-tech/tongues-translator) |
 
 ---
 
 ### 💼 Internships & Work Experience
 
-#### 🔹 **Innovation Engineer Intern — Forge Innovation & Ventures**
-- Engineered an end-to-end evaluation dashboard (**GIE Rubric Management System**) using **FastAPI** and **Pandas** to transform and visualize multi-cohort rubric assessment metrics.
-- Developed REST endpoints (`/students`, `/skills`, `/assessment_table`, `/skill_summary`) with integrated CORS middleware and mounted static frontend routing.
-- Built interactive frontend visualization dashboards using **Chart.js** to evaluate skill progress across cohorts.
+#### 🔹 **Innovation Engineer — Forge Innovation and Ventures** (Jul 2025 – Dec 2025)
+- Built the GIE Rubric Management System and the Drone Management Software.
+- Gained exposure to Django, Android, NLP and computer vision.
 
-#### 🔹 **Yuva Interns**
-- Completed 4 practical software engineering and full-stack development tasks.
+#### 🔹 **Data Science and Analytics Intern — Future Interns** (Jan 2026 – Feb 2026)
+- Completed three tasks during a one-month data science and analytics internship.
 
-#### 🔹 **Future Interns**
-- Completed 3 domain-focused data engineering tasks.
+#### 🔹 **Logistics Data Analyst Intern — YuvaIntern (Remote)** (Sep 2026 – Oct 2026)
+- Analyzed logistics delivery data, evaluated delivery performance and carrier reliability, and completed four data analytics tasks during a 4-week internship.
+
+#### 🔹 **Full Stack Developer Intern, R&D Team — Kovaion Consulting India Pvt. Ltd.** (Sep 2026 – Nov 2026)
+- Built full-stack web applications with React, Node.js, Express and MongoDB as part of the R&D team.
+- Developed the Student Database Management System and the Tongues translation app, both deployed live.
 
 ---
 
