@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:4B0082&height=200&section=header&text=SHAMINI%20SENTHILKUMAR&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=ASPIRING%20DATA%20SCIENTIST%20%26%20FULL%20STACK%20DEVELOPER&descAlignY=62&descAlign=50" width="100%" />
+  <img src="banner.svg" width="100%" />
 </p>
 
 <p align="center">
